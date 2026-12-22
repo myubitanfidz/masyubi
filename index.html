@@ -348,111 +348,140 @@
       .trust-group[aria-hidden="true"] { display: none; }
     }
 
-    /* Service bento */
+    /* Service cards (uniform left-to-right grid) */
     .svc-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
     }
-    .svc-featured { grid-column: span 2; }
-    .svc-wide { grid-column: span 3; }
 
-    @media (max-width: 900px) {
-      .svc-grid { grid-template-columns: 1fr 1fr; }
-      .svc-featured { grid-column: span 2; }
-      .svc-wide { grid-column: span 2; }
+    @media (max-width: 960px) {
+      .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
     }
-    @media (max-width: 600px) {
-      .svc-grid { grid-template-columns: 1fr; }
-      .svc-featured, .svc-wide { grid-column: span 1; }
+    @media (max-width: 640px) {
+      .svc-grid { grid-template-columns: 1fr; gap: 14px; }
     }
 
     .svc-card {
       position: relative;
       background: #FFFFFF;
-      border: 1px solid #E5E1D6;
+      border: 1px solid #DDD8CC;
       border-radius: 16px;
-      padding: 24px;
-      transition: border-color .25s, transform .25s;
+      padding: 26px 24px 22px;
       display: flex;
       flex-direction: column;
-      min-height: 190px;
+      height: 100%;
+      transition: border-color 180ms cubic-bezier(0.23, 1, 0.32, 1), transform 180ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 180ms cubic-bezier(0.23, 1, 0.32, 1);
     }
-    .svc-card:hover {
+    .svc-card.is-popular {
       border-color: #1B4A38;
-      transform: translateY(-2px);
+      box-shadow: 0 1px 0 0 #1B4A38 inset;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .svc-card:hover {
+        border-color: #1B4A38;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px -16px rgba(27, 74, 56, 0.28);
+      }
+      .svc-link:hover {
+        color: #123628;
+        gap: 8px;
+      }
+    }
+    .svc-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
     }
     .svc-num {
       font-family: 'Lora', Georgia, serif;
-      font-style: normal;
-      font-weight: 500;
-      font-size: 13px;
+      font-weight: 600;
+      font-size: 0.875rem;
       color: #1B4A38;
+      font-variant-numeric: tabular-nums;
       letter-spacing: 0.04em;
-      margin-bottom: 22px;
+    }
+    .svc-time {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #3E473E;
+      background: #F4F1EA;
+      border: 1px solid #E5E1D6;
+      border-radius: 999px;
+      padding: 4px 10px;
+      white-space: nowrap;
+    }
+    .svc-card.is-popular .svc-time {
+      background: #1B4A38;
+      border-color: #1B4A38;
+      color: #FBF8F0;
     }
     .svc-card h3 {
-      font-family: 'Lora', Georgia, serif;
-      font-size: 22px;
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-      line-height: 1.15;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+      margin-bottom: 10px;
       color: #1A1F1A;
+      text-wrap: balance;
     }
     .svc-card p {
-      font-size: 13.5px;
-      line-height: 1.6;
-      color: rgba(26, 31, 26, 0.6);
-      max-width: 460px;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: #4A524A;
+      margin-bottom: 22px;
+      text-wrap: pretty;
     }
     .svc-foot {
       margin-top: auto;
-      padding-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid #EAE6DC;
       display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 11.5px;
-      color: rgba(26, 31, 26, 0.42);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .svc-price-label {
+      display: block;
+      font-size: 0.75rem;
       font-weight: 500;
+      color: #5C645C;
+      margin-bottom: 2px;
     }
-    .svc-foot::before {
-      content: '';
-      width: 22px;
-      height: 1px;
-      background: currentColor;
-      flex-shrink: 0;
+    .svc-price {
+      display: block;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.375rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #1B4A38;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.015em;
     }
-
-    .svc-featured {
-      background: #1B4A38;
-      color: #FBF8F0;
-      border-color: #1B4A38;
-      padding: 32px;
+    .svc-price.is-custom {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #1A1F1A;
     }
-    .svc-featured .svc-num { color: #D4E8D0; }
-    .svc-featured h3 {
-      color: #FBF8F0;
-      font-size: 30px;
-      line-height: 1.08;
+    .svc-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 44px;
+      padding: 0 2px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #1B4A38;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 160ms cubic-bezier(0.23, 1, 0.32, 1), gap 160ms cubic-bezier(0.23, 1, 0.32, 1), transform 140ms cubic-bezier(0.23, 1, 0.32, 1);
     }
-    .svc-featured p {
-      color: rgba(251, 248, 240, 0.72);
-      font-size: 14.5px;
-      max-width: 520px;
-    }
-    .svc-featured .svc-foot { color: rgba(251, 248, 240, 0.5); }
-    .svc-featured:hover { border-color: #0F3527; }
-    .svc-featured .svc-badge {
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      font-family: 'Caveat', cursive;
-      font-size: 18px;
-      color: #D4E8D0;
-      transform: rotate(4deg);
+    .svc-link:active {
+      transform: scale(0.97);
     }
 
     /* Portfolio case cards */
@@ -1117,46 +1146,101 @@
 
     <div class="svc-grid">
 
-      <div class="svc-card svc-featured">
-        <div class="svc-num">01 / 06</div>
-        <h3>Landing page<br>satu halaman.</h3>
-        <p>Halaman fokus untuk iklan atau promo. Cocok untuk kamu yang baru mulai jualan online dan ingin cepat tayang.</p>
-        <div class="svc-foot">3–7 hari kerja · mulai Rp 1jt</div>
-      </div>
-
-      <div class="svc-card">
-        <h3>Website profil usaha</h3>
-        <p>Supaya bisnismu terlihat lebih meyakinkan. Ada halaman tentang, layanan, dan kontak.</p>
-        <div class="svc-foot">2–3 minggu</div>
-      </div>
-
-      <div class="svc-card">
-        <h3>Toko online</h3>
-        <p>Katalog rapi, keranjang, dan pembayaran online. Pelanggan tinggal klik, pesanan masuk.</p>
-        <div class="svc-foot">4–8 minggu</div>
-      </div>
-
-      <div class="svc-card">
-        <h3>Blog & konten</h3>
-        <p>Website dengan sistem artikel yang gampang di-update sendiri.</p>
-        <div class="svc-foot">1–2 minggu</div>
-      </div>
-
-      <div class="svc-card">
-        <h3>Perbaikan website</h3>
-        <p>Website lama terasa lambat atau tampilannya rusak? Bisa kami bantu rapikan.</p>
-        <div class="svc-foot">tergantung kasus</div>
-      </div>
-
-      <div class="svc-card svc-wide" style="min-height: auto;">
-        <div class="grid md:grid-cols-2 gap-6 md:gap-10 items-center">
-          <div>
-            <h3>Perawatan bulanan</h3>
-            <p>Update konten, backup, dan cek keamanan tiap bulan. Kamu nggak perlu mikirin teknisnya.</p>
-          </div>
-          <div class="svc-foot" style="padding-top: 0; margin-top: 0;">mulai Rp 300rb/bulan · bisa berhenti kapan saja</div>
+      <article class="svc-card is-popular">
+        <div class="svc-top">
+          <span class="svc-num">01</span>
+          <span class="svc-time">Paling diminati</span>
         </div>
-      </div>
+        <h3>Landing page satu halaman</h3>
+        <p>Halaman fokus untuk iklan, promo, atau jasa. Rapi di HP &amp; laptop, cepat tayang dalam 3–7 hari kerja.</p>
+        <div class="svc-foot">
+          <div>
+            <span class="svc-price-label">Mulai dari</span>
+            <span class="svc-price">Rp 1jt</span>
+          </div>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20tertarik%20Landing%20Page%20satu%20halaman" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-top">
+          <span class="svc-num">02</span>
+          <span class="svc-time">2–3 minggu</span>
+        </div>
+        <h3>Website profil usaha</h3>
+        <p>Supaya bisnismu tampil lebih meyakinkan. Lengkap halaman tentang, layanan, galeri, dan kontak.</p>
+        <div class="svc-foot">
+          <div>
+            <span class="svc-price-label">Mulai dari</span>
+            <span class="svc-price">Rp 5jt</span>
+          </div>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20tertarik%20Website%20Profil%20Usaha" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-top">
+          <span class="svc-num">03</span>
+          <span class="svc-time">4–8 minggu</span>
+        </div>
+        <h3>Toko online</h3>
+        <p>Katalog produk rapi, keranjang belanja, dan pembayaran online. Pelanggan tinggal klik, pesanan masuk.</p>
+        <div class="svc-foot">
+          <div>
+            <span class="svc-price-label">Mulai dari</span>
+            <span class="svc-price">Rp 12jt+</span>
+          </div>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20tertarik%20Toko%20Online" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-top">
+          <span class="svc-num">04</span>
+          <span class="svc-time">1–2 minggu</span>
+        </div>
+        <h3>Blog &amp; konten</h3>
+        <p>Website artikel &amp; jurnal dengan sistem yang gampang diperbarui sendiri kapan saja.</p>
+        <div class="svc-foot">
+          <div>
+            <span class="svc-price-label">Harga</span>
+            <span class="svc-price is-custom">Sesuai kebutuhan</span>
+          </div>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20tanya%20harga%20Blog%20%26%20Konten" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-top">
+          <span class="svc-num">05</span>
+          <span class="svc-time">Estimasi cepat</span>
+        </div>
+        <h3>Perbaikan website</h3>
+        <p>Website lama terasa lambat, error, atau berantakan di HP? Kami bantu cek dan rapikan sampai normal.</p>
+        <div class="svc-foot">
+          <div>
+            <span class="svc-price-label">Harga</span>
+            <span class="svc-price is-custom">Tergantung kasus</span>
+          </div>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20butuh%20Perbaikan%20Website" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-top">
+          <span class="svc-num">06</span>
+          <span class="svc-time">Bisa stop kapan saja</span>
+        </div>
+        <h3>Perawatan bulanan</h3>
+        <p>Update konten, backup data, dan cek keamanan rutin tiap bulan. Kamu nggak perlu mikirin teknisnya.</p>
+        <div class="svc-foot">
+          <div>
+            <span class="svc-price-label">Mulai dari</span>
+            <span class="svc-price">Rp 300rb<span style="font-size:0.875rem;font-weight:500;color:#5C645C;">/bln</span></span>
+          </div>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20tertarik%20Perawatan%20Bulanan" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
 
     </div>
 
