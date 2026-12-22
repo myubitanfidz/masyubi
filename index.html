@@ -992,9 +992,164 @@
     }
     .faq-list-new { border-top: 1px solid #E5E1D6; }
     .faq-item-new { border-bottom: 1px solid #E5E1D6; }
+
+    /* Promo 10 pelanggan awal */
+    .promo-bar {
+      background: #1B4A38;
+      color: #FBF8F0;
+      font-size: 0.8125rem;
+      line-height: 1.4;
+      padding: 10px 16px;
+      text-align: center;
+    }
+    .promo-bar-inner {
+      max-width: 72rem;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 14px;
+    }
+    .promo-bar-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(251, 248, 240, 0.14);
+      border: 1px solid rgba(251, 248, 240, 0.28);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: #FBF8F0;
+    }
+    .promo-bar a {
+      color: #D4E8D0;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+    .promo-card {
+      background: #FFFFFF;
+      border: 1.5px solid #1B4A38;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      max-width: 30rem;
+      box-shadow: 0 8px 24px -18px rgba(27, 74, 56, 0.45);
+    }
+    .promo-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .promo-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FDF2EE;
+      border: 1px solid #F0C9BA;
+      color: #A24127;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    .promo-counter {
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: #1B4A38;
+      font-variant-numeric: tabular-nums;
+      background: #EEF5F1;
+      border: 1px solid #C8DEC9;
+      border-radius: 8px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+    .promo-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #1A1F1A;
+      line-height: 1.35;
+      margin-bottom: 4px;
+    }
+    .promo-card-title s {
+      font-weight: 500;
+      color: #6B726B;
+      margin-right: 4px;
+    }
+    .promo-card-title strong {
+      color: #1B4A38;
+    }
+    .promo-card-sub {
+      font-size: 0.8125rem;
+      color: #4A524A;
+      margin-bottom: 10px;
+    }
+    .promo-track {
+      height: 8px;
+      background: #ECE8DF;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .promo-fill {
+      height: 100%;
+      width: 0%;
+      background: #1B4A38;
+      border-radius: 999px;
+      transition: width 280ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .promo-strike {
+      display: inline-block;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #6B726B;
+      text-decoration: line-through;
+      margin-right: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .promo-chip-inline {
+      display: inline-flex;
+      align-items: center;
+      background: #FDF2EE;
+      border: 1px solid #F0C9BA;
+      color: #A24127;
+      font-size: 0.75rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      border-radius: 999px;
+      padding: 2px 8px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .promo-card.is-full {
+      border-color: #C9C4B8;
+    }
+    .promo-card.is-full .promo-tag {
+      background: #F4F1EA;
+      border-color: #DCD7CC;
+      color: #5C645C;
+    }
+    .promo-card.is-full .promo-fill {
+      background: #5C645C;
+    }
   </style>
 </head>
 <body class="bg-cream text-ink font-body antialiased overflow-x-hidden">
+
+  <!-- ============ PENGUMUMAN PROMO (EDIT ANGKA DI BAWAH: CARI "PROMO_CONFIG") ============ -->
+  <div class="promo-bar" role="region" aria-label="Promo 10 pelanggan awal">
+    <div class="promo-bar-inner">
+      <span><strong>Diskon 10 pelanggan awal:</strong> Landing page <s style="opacity:.75;">Rp&nbsp;1jt</s> <strong>Rp&nbsp;500rb</strong></span>
+      <span class="promo-bar-pill">Slot <span data-promo-count>0/10</span></span>
+      <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20klaim%20promo%20Rp%20500rb%20untuk%2010%20pelanggan%20awal" data-promo-cta>Ambil slot →</a>
+    </div>
+  </div>
 
   <!-- ============ NAVBAR ============ -->
   <header class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-[#E5E1D6]">
@@ -1049,16 +1204,33 @@
           <em class="text-primary">nggak ribet</em> kok.
         </h1>
 
-        <p class="text-ink/70 text-base sm:text-lg leading-relaxed mb-7 sm:mb-8 max-w-lg">
+        <p class="text-ink/70 text-base sm:text-lg leading-relaxed mb-5 sm:mb-6 max-w-lg">
           Kami bantu UMKM, bisnis lokal, instansi, dan individu punya website yang sesuai kebutuhan.
           Mulai dari ngobrol santai dulu — gratis, tanpa paksaan.
         </p>
 
+        <div class="promo-card" id="promoCard" role="status" aria-live="polite">
+          <div class="promo-card-top">
+            <span class="promo-tag" data-promo-tag>DISKON 50% · 10 PELANGGAN AWAL</span>
+            <span class="promo-counter" data-promo-count>0/10</span>
+          </div>
+          <p class="promo-card-title" data-promo-title>
+            Harga spesial <strong>Rp 500rb</strong> <s>Rp 1jt</s>
+          </p>
+          <p class="promo-card-sub" data-promo-sub>
+            Tersisa <strong>10 slot</strong> untuk landing page 1 halaman. Harga kembali normal setelah kuota penuh.
+          </p>
+          <div class="promo-track" aria-hidden="true">
+            <div class="promo-fill" data-promo-fill style="width: 0%;"></div>
+          </div>
+        </div>
+
         <div class="flex flex-col sm:flex-row flex-wrap gap-3">
-          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20konsultasi%20gratis"
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20klaim%20promo%20Rp%20500rb%20untuk%2010%20pelanggan%20awal"
+             data-promo-cta
              class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-5 sm:px-6 py-3 sm:py-3.5 rounded-pill transition shadow-soft w-full sm:w-auto">
             <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Konsultasi Gratis
+            Ambil Promo Rp 500rb
           </a>
           <a href="#portofolio" class="inline-flex items-center justify-center gap-2 bg-white border border-[#E5E1D6] hover:border-primary hover:text-primary text-ink font-semibold px-5 sm:px-6 py-3 sm:py-3.5 rounded-pill transition w-full sm:w-auto">
             Lihat Contoh Dulu
@@ -1152,16 +1324,16 @@
       <article class="svc-card is-popular">
         <div class="svc-top">
           <span class="svc-num">01</span>
-          <span class="svc-time">Paling diminati</span>
+          <span class="svc-time" data-promo-badge>Promo · <span data-promo-count>0/10</span></span>
         </div>
         <h3>Landing page satu halaman</h3>
         <p>Halaman fokus untuk iklan, promo, atau jasa. Rapi di HP &amp; laptop, cepat tayang dalam 3–7 hari kerja.</p>
         <div class="svc-foot">
           <div>
-            <span class="svc-price-label">Mulai dari</span>
-            <span class="svc-price">Rp 1jt</span>
+            <span class="svc-price-label" data-promo-price-label>Promo 10 pelanggan awal</span>
+            <span class="svc-price" data-promo-price-html><span class="promo-strike">Rp 1jt</span>Rp 500rb</span>
           </div>
-          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20tertarik%20Landing%20Page%20satu%20halaman" class="svc-link">Tanya <span aria-hidden="true">→</span></a>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20klaim%20promo%20Landing%20Page%20Rp%20500rb" data-promo-cta class="svc-link">Ambil <span aria-hidden="true">→</span></a>
         </div>
       </article>
 
@@ -1487,11 +1659,11 @@
               <span>Bantu muncul di Google</span>
             </div>
           </div>
-          <div class="price-value">
-            Rp 1jt
-            <small>sekali bayar</small>
+          <div class="price-value" data-promo-menu-price>
+            <span class="promo-strike">Rp 1jt</span>Rp 500rb
+            <small>promo 10 awal · <span data-promo-count>0/10</span></small>
           </div>
-          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20tertarik%20paket%20Mulai" class="price-cta">Pilih</a>
+          <a href="https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20klaim%20promo%20Paket%20Mulai%20Rp%20500rb" data-promo-cta class="price-cta filled">Ambil Promo</a>
         </div>
 
         <div class="price-row">
@@ -1785,6 +1957,68 @@
 
   <script src="assets/js/main.js"></script>
   <script>
+    /* =====================================================================
+       PROMO_CONFIG — EDIT ANGKA INI SAJA KALAU SUDAH ADA YANG BELI
+       Contoh: sudah 2 pelanggan beli -> ubah terpakai: 0 menjadi terpakai: 2
+       Semua tulisan 0/10, sisa slot, progress bar & harga otomatis berubah.
+       ===================================================================== */
+    const PROMO_CONFIG = {
+      terpakai: 0,
+      total: 10,
+      hargaPromo: 'Rp 500rb',
+      hargaNormal: 'Rp 1jt'
+    };
+
+    (function applyPromo() {
+      const total = Math.max(1, Number(PROMO_CONFIG.total) || 10);
+      const used = Math.min(total, Math.max(0, Number(PROMO_CONFIG.terpakai) || 0));
+      const left = total - used;
+      const pct = Math.round((used / total) * 100);
+      const label = `${used}/${total}`;
+      const isFull = left === 0;
+
+      document.querySelectorAll('[data-promo-count]').forEach(el => {
+        el.textContent = label;
+      });
+      document.querySelectorAll('[data-promo-fill]').forEach(el => {
+        el.style.width = `${pct}%`;
+      });
+
+      const card = document.getElementById('promoCard');
+      if (isFull) {
+        if (card) card.classList.add('is-full');
+        document.querySelectorAll('[data-promo-tag]').forEach(el => {
+          el.textContent = 'KUOTA PROMO PENUH';
+        });
+        document.querySelectorAll('[data-promo-title]').forEach(el => {
+          el.innerHTML = `Promo ${total} pelanggan awal telah selesai · Normal <strong>${PROMO_CONFIG.hargaNormal}</strong>`;
+        });
+        document.querySelectorAll('[data-promo-sub]').forEach(el => {
+          el.textContent = 'Terima kasih! Semua slot promo sudah terisi. Kamu tetap bisa pesan dengan harga normal.';
+        });
+        document.querySelectorAll('[data-promo-badge]').forEach(el => {
+          el.textContent = 'Paling diminati';
+        });
+        document.querySelectorAll('[data-promo-price-label]').forEach(el => {
+          el.textContent = 'Mulai dari';
+        });
+        document.querySelectorAll('[data-promo-price-html]').forEach(el => {
+          el.textContent = PROMO_CONFIG.hargaNormal;
+        });
+        document.querySelectorAll('[data-promo-menu-price]').forEach(el => {
+          el.innerHTML = `${PROMO_CONFIG.hargaNormal}<small>sekali bayar</small>`;
+        });
+        document.querySelectorAll('[data-promo-cta]').forEach(el => {
+          el.href = 'https://wa.me/62811142660?text=Halo%20Masyubi%2C%20saya%20mau%20konsultasi%20Landing%20Page';
+          if (el.id !== '' || el.classList.contains('price-cta')) el.textContent = 'Pilih';
+        });
+      } else {
+        document.querySelectorAll('[data-promo-sub]').forEach(el => {
+          el.innerHTML = `Tersisa <strong>${left} slot</strong> untuk landing page 1 halaman. Harga kembali normal setelah kuota penuh.`;
+        });
+      }
+    })();
+
     // FAQ accordion
     document.querySelectorAll('.faq-item-new').forEach(item => {
       const q = item.querySelector('.faq-q-new');
