@@ -2,47 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://masyubi.my.id/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://masyubi.my.id/demos/blog-fotografi/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://masyubi.my.id/demos/portofolio-fotografer/</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://masyubi.my.id/demos/ruang-seduh/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://masyubi.my.id/demos/rona/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://masyubi.my.id/demos/blog-fotografi/</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://masyubi.my.id/demos/profil-instansi/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://masyubi.my.id/demos/dashboard/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://masyubi.my.id/client/napdev/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://masyubi.my.id/demos/rona/</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://masyubi.my.id/privasi/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://masyubi.my.id/syarat/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>

@@ -3,8 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://masyubi.my.id/demos/rona/">
   <meta name="description" content="RONA Pocket — konsep kamera compact untuk cerita sehari-hari. Demo website oleh Masyubi.">
-  <meta name="theme-color" content="#F3F0E8">
+  <meta name="theme-color" content="#F4F4F1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:url" content="https://masyubi.my.id/demos/rona/">
+  <meta property="og:title" content="RONA Pocket — Demo Landing Page Produk oleh Masyubi">
+  <meta property="og:description" content="Konsep landing page kamera compact dengan galeri foto interaktif, pilihan warna, spesifikasi, dan ringkasan produk.">
+  <meta property="og:image" content="https://masyubi.my.id/demos/rona/assets/images/camera-paper.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <title>RONA Pocket — Yang biasa. Jadi berarti.</title>
   <script>
     if (location.pathname.endsWith('/rona')) {
@@ -14,18 +23,10 @@
     }
   </script>
   <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
-  <noscript><link rel="stylesheet" href="assets/css/fonts-local.css"><link rel="stylesheet" href="assets/css/style.css"></noscript>
-  <script>
-    // Insert after resolving the directory URL so speculative loading uses the correct path.
-    const fontSheet = location.protocol === 'file:' ? 'assets/css/fonts-local.css' : 'assets/css/fonts.css';
-    for (const href of [fontSheet, 'assets/css/style.css']) {
-      const stylesheet = document.createElement('link');
-      stylesheet.rel = 'stylesheet';
-      stylesheet.href = href;
-      stylesheet.setAttribute('blocking', 'render');
-      document.head.appendChild(stylesheet);
-    }
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Lewati ke konten</a>
@@ -70,7 +71,7 @@
     <section class="faq wrap section" aria-labelledby="faq-title"><div><p class="eyebrow">04 / SEBELUM KAMU BERTANYA</p><h2 id="faq-title">Sedikit penjelasan.</h2></div><div class="faq-list"><details><summary>Apakah RONA produk sungguhan?</summary><p>RONA adalah brand dan produk fiktif yang dibuat untuk demo portofolio Masyubi. Kamera ini belum diproduksi.</p></details><details><summary>Apakah foto di galeri diambil dengan kamera ini?</summary><p>Tidak. Galeri menggunakan foto ilustrasi dari Unsplash, bukan hasil pengujian kamera RONA.</p></details><details><summary>Apakah saya bisa membeli produknya?</summary><p>Tidak. Website ini tidak menerima transaksi atau pemesanan. Tombol ringkasan hanya memperlihatkan pilihan varian konsep.</p></details><details><summary>Apa yang ditunjukkan oleh demo website ini?</summary><p>Desain halaman produk yang responsif, navigasi, pemilihan warna, galeri interaktif, dan dialog yang dapat diakses menggunakan keyboard, dengan HTML, CSS, dan JavaScript vanilla.</p></details></div></section>
     <section class="closing" aria-labelledby="closing-title"><div class="wrap"><p class="eyebrow">CERITA BERIKUTNYA ADA DI DEKATMU.</p><h2 id="closing-title">Jangan tunggu<br>momen besar.</h2><div class="closing-bottom"><p>Mulai dari yang ada di depanmu.</p><a class="button button-paper" href="#kamera">Jelajahi Kamera <span aria-hidden="true">↗</span></a></div></div></section>
   </main>
-  <footer class="footer wrap"><a class="wordmark" href="#" aria-label="RONA, kembali ke atas">RONA<span aria-hidden="true">®</span></a><nav aria-label="Navigasi footer"><a href="#kamera">Kamera</a><a href="#hasil-foto">Hasil Foto</a><a href="#detail">Detail</a></nav><p>Konsep fiktif — demo website oleh <a href="../../index.html">Masyubi ↗</a></p></footer>
+  <footer class="footer wrap"><a class="wordmark" href="#" aria-label="RONA, kembali ke atas">RONA<span aria-hidden="true">®</span></a><nav aria-label="Navigasi footer"><a href="#kamera">Kamera</a><a href="#hasil-foto">Hasil Foto</a><a href="#detail">Detail</a></nav><p>Konsep fiktif — demo website oleh <a href="../../#portofolio">Masyubi ↗</a></p></footer>
   <dialog id="summary-dialog" aria-labelledby="summary-title"><button class="dialog-close" type="button" data-close aria-label="Tutup ringkasan" autofocus>×</button><p class="eyebrow">RINGKASAN PRODUK KONSEP</p><h2 id="summary-title">RONA Pocket.</h2><img id="summary-image" loading="lazy" src="assets/images/camera-paper.webp" width="1000" height="760" alt="Ilustrasi varian kamera yang dipilih."><p class="summary-color">Warna pilihan: <strong id="summary-color">Paper</strong></p><p>RONA adalah konsep produk untuk demo portofolio. Tidak ada transaksi atau pemesanan.</p><button class="button" type="button" data-close>Kembali menjelajah <span aria-hidden="true">→</span></button></dialog>
   <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-caption"><button class="dialog-close" type="button" data-close aria-label="Tutup foto" autofocus>×</button><figure><img id="lightbox-image" loading="lazy" src="assets/images/city.webp" width="1200" height="900" alt=""><figcaption id="lightbox-caption"></figcaption></figure><div class="lightbox-controls"><button type="button" id="previous-photo" aria-label="Foto sebelumnya">← <span>Sebelumnya</span></button><p id="photo-count" aria-live="polite">1 / 6</p><button type="button" id="next-photo" aria-label="Foto berikutnya"><span>Berikutnya</span> →</button></div><p class="lightbox-note">Foto ilustrasi, bukan hasil kamera RONA.</p></dialog>
   <script>
