@@ -1,6 +1,6 @@
 /* ==========================================================================
    Ruang Seduh — Artisan Specialty Coffee Roastery
-   Display: Fraunces (Optical Soft Serif) | UI: Plus Jakarta Sans
+   Typography: Plus Jakarta Sans (Unified Sans)
    ========================================================================== */
 
 @font-face {
@@ -24,8 +24,8 @@
   --border-strong: #c7b9a6;
   --error: #9c2f24;
 
-  --ui: Jakarta, 'Plus Jakarta Sans', system-ui, sans-serif;
-  --editorial: 'Fraunces', Georgia, serif;
+  --ui: Jakarta, 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --editorial: Jakarta, 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 
@@ -106,11 +106,9 @@ h1, h2, h3, p, figure {
 
 h1, h2 {
   font-family: var(--editorial);
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-variation-settings: "SOFT" 45, "WONK" 0;
+  font-weight: 700;
   line-height: 1.12;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 

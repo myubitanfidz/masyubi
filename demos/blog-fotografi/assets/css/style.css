@@ -1,6 +1,6 @@
 /* ==========================================================================
    Ruang Cahaya — Independent Print Photo Journal
-   Display & Reading Serif: Newsreader | UI: IBM Plex Sans | Meta: IBM Plex Mono
+   Typography: Plus Jakarta Sans (Unified Sans)
    ========================================================================== */
 
 :root {
@@ -13,9 +13,9 @@
   --line: #d4dbe0;
   --line-strong: #141618;
 
-  --serif: 'Newsreader', Georgia, serif;
-  --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
-  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --serif: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
   scroll-behavior: smooth;
@@ -80,9 +80,8 @@ p {
 
 h1, h2, h3 {
   font-family: var(--serif);
-  font-optical-sizing: auto;
-  font-weight: 400;
-  line-height: 1.14;
+  font-weight: 700;
+  line-height: 1.16;
   margin: 0 0 1.25rem;
   text-wrap: balance;
 }

@@ -1,6 +1,6 @@
 /* ==========================================================================
    Lajur — Precision Operational SaaS Dashboard (Anti-Purple-Slop)
-   UI: Plus Jakarta Sans | Numbers & IDs: JetBrains Mono
+   Typography: Plus Jakarta Sans (Tabular Nums)
    Palette: Operational Slate + Deep Emerald Teal (#0F6D5E) + Amber Attention
    ========================================================================== */
 
@@ -22,8 +22,8 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 
-  --ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --ui: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
 
   font-family: var(--ui);
   color: var(--ink);

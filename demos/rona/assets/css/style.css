@@ -1,6 +1,6 @@
 /* ==========================================================================
    RONA Pocket — Precision Industrial Camera Showcase
-   Display: Space Grotesk | Body: Inter | Optical Specs: JetBrains Mono
+   Typography: Plus Jakarta Sans (Unified Sans)
    ========================================================================== */
 
 :root {
@@ -14,9 +14,9 @@
   --line-strong: #b8bab2;
   --sand: #e7e7e2;
 
-  --display: 'Space Grotesk', system-ui, sans-serif;
-  --ui: 'Inter', system-ui, -apple-system, sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --ui: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --content: 76rem;
